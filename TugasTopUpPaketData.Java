@@ -1,6 +1,6 @@
 // Aplikasi Top Up Paket Data
 
-//tidak menggunak modifier public karena yang digunakan dalam file ini class "TopUpPaketData" adalah class utama.
+//tidak menggunakan modifier public karena yang digunakan dalam file ini class "TopUpPaketData" adalah class utama.
 class PenggunaKartu {   //Mendefinisikan class PenggunaKartu sebagai superclass/Class induk untuk pengguna kartu reguler
     protected String NomorTelepon;      //menggunakan protected agar dapat diakses oleh class ini dan subclass (KartuBonusKuota)
     protected int PaketData;        //dalam MB
